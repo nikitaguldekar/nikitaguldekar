@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Nikita Guldekar 👋
 
-<!--
-**nikitaguldekar/nikitaguldekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cybersecurity Research Intern
 
-Here are some ideas to get you started:
+Focused on:
+- Threat Intelligence
+- MITRE ATT&CK Research
+- Malware Analysis
+- IOC Investigation
+- Defensive Security Research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+# Current Internship Project
+
+## MITRE ATT&CK Research Internship
+
+Research Areas:
+- Campaign Analysis
+- ATT&CK Technique Mapping
+- Malware Investigation
+- Detection & Mitigation Strategies
+- Threat Intelligence Documentation
+
+---
+
+# Technical Interests
+
+- Threat Hunting
+- SOC Operations
+- Malware Research
+- Incident Response
+- Cyber Threat Intelligence
+
+---
+
+# Tools & Frameworks
+
+- MITRE ATT&CK
+- GitHub
+- IOC Analysis
+- Threat Research
+- Security Documentation
+
+---
+
+# Current Goals
+
+- Building professional cybersecurity research skills
+- Improving threat analysis capabilities
+- Developing technical documentation expertise
+
+---
+
+# Repository Highlights
+
+| Project | Description |
+|---|---|
+| MITRE ATT&CK Internship | Campaign & malware research |
+| Threat Intelligence Notes | IOC and ATT&CK documentation |
+| Detection Research | Defensive security analysis |
+
+---
+
+# Status
+
+Learning and building cybersecurity research expertise 🚀
